@@ -1,0 +1,10 @@
+QT += core sql testlib
+QT -= gui
+CONFIG += console testcase c++17
+msvc: QMAKE_CXXFLAGS += /utf-8
+CONFIG -= app_bundle
+TEMPLATE = app
+TARGET = quickpath_tests
+INCLUDEPATH += ../src
+SOURCES += test_store.cpp ../src/store.cpp
+HEADERS += ../src/store.h
